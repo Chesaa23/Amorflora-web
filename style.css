@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  background: #fff5ff;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+header {
+  background: lab(70.98% 19.58 -9.28);
+  color: rgb(154, 112, 148);
+  padding: 20px 0;
+}
+
+header h1 {
+  text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin-top: 10px;
+}
+
+nav a {
+  color: rgb(245, 233, 255);
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+.hero {
+  background: url('https://via.placeholder.com/1100x400') center/cover no-repeat;
+  color: rgb(60, 0, 99);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #e597bb;
+  color: rgb(76, 9, 91);
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #d17aa3;
+}
+
+section {
+  padding: 50px 0;
+}
+
+.services .cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.services .card {
+  width: 250px;
+  height: 300px;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background: #fff;
+  overflow-y: auto; /* scroll jika teks kepanjangan */
+}
+
+/* scrollbar custom */
+.services .card::-webkit-scrollbar {
+  width: 8px;
+}
+
+.services .card::-webkit-scrollbar-thumb {
+  background: #e597bb;
+  border-radius: 8px;
+}
+
+.services .card::-webkit-scrollbar-track {
+  background: #fbe8f3;
+}
+
+footer {
+  background: lab(70.98% 19.58 -9.28);
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+}
